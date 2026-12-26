@@ -1,0 +1,6 @@
+{
+  "name": "Multi-Agent Operations Center",
+  "description": "Dark ops console for simulated multi-agent orchestration with interactive DAG, span traces, evaluations, human approval queue, cost/latency analytics, and live synthetic run simulation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
